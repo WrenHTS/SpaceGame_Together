@@ -5,7 +5,7 @@ public class GravitationalPull2D : MonoBehaviour
     [Header("Gravity Settings")]
     [SerializeField] private LayerMask pullableLayer;
     [SerializeField] private float gravityIntensity = 10f;
-    [SerializeField] private float influenceRange = 5f;
+    [SerializeField] private float influenceRange = 10f;
 
     private void FixedUpdate()
     {
