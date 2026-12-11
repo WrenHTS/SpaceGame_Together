@@ -35,5 +35,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level4.unity
     guid: 68213601bb8b72043bb6bdeeb0b43627
+  - enabled: 1
+    path: Assets/Scenes/End Screen.unity
+    guid: 69fc169c52038e6478ed2e377b996e8e
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
